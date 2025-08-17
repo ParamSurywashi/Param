@@ -31,6 +31,9 @@ function Header() {
         <div className="Nav">
           <div className="Nav_Points">
             <ol className="Nav_List">
+            <li className="Nav_Content">
+                <Link to="/">Home</Link>
+              </li>
               <li className="Nav_Content">
                 <Link to="/about">About</Link>
               </li>
