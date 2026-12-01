@@ -15,7 +15,7 @@
 }
 
 .LogoBox {
-    margin-left: 10%;
+    margin-left: clamp(1rem, 4vw, 4rem);
     width: 70px;
     max-width: 100%;
     height: auto;
@@ -156,7 +156,7 @@
     top: 0px;
     bottom: 0px;
     right: 0px;
-    width: 50%;
+    width: min(80vw, 24rem);
     background-color: #951432;
     height: 100%;
     z-index: 10;
@@ -178,12 +178,14 @@
     -webkit-box-align: center;
     align-items: center;
     flex-direction: column;
+    gap: 1.25rem;
     width: auto;
-    height: 60%;
+    height: auto;
     position: relative;
     right: 0px;
     margin-left: auto;
-    margin-top: 35%;
+    margin-top: 0;
+    padding: 6rem 1rem 2rem;
 }
 
 .RightPanel .Nav_Content {
@@ -193,6 +195,7 @@
     -webkit-box-align: center;
     align-items: center;
     width: 100%;
+    margin: 0;
     font-family: "SF Mono", "Fira Code", "Fira Mono", "Roboto Mono", "Lucida Console", Monaco, monospace;
     font-size: 26px;
     flex-direction: column;
@@ -255,7 +258,12 @@ a:hover {
     }
 
     .header {
-        padding: 0px 2px;
+        padding: 0 1rem;
+    }
+
+    .RightPanel.open {
+        height: 100vh;
+        height: 100dvh;
     }
     .RightPanel.open {
         display: block;

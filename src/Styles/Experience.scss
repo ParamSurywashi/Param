@@ -3,7 +3,7 @@
     flex-direction: row;
     justify-content: space-around;
     color: darkgoldenrod;
-    font-size: 4em;
+    font-size: clamp(2rem, 7vw, 4rem);
 }
 .vertical-timeline-element {
     transition: transform 0.3s ease, box-shadow 0.3s ease; 
@@ -21,3 +21,9 @@
   .vertical-timeline-element-title {
     font-size: 28px;
   }
+
+@media (max-width: 40em) {
+  .vertical-timeline-element-title {
+    font-size: 1.25rem;
+  }
+}

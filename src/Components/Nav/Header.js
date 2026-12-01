@@ -67,10 +67,10 @@ function Header() {
       </div>
       <div className={`RightPanel ${showNavbar ? "open" : ""}`}>
         <ol className="Nav_List">
-          <li className="Nav_Content"><Link to="/about">About</Link></li>
-          <li className="Nav_Content"><Link to="/experience">Experience </Link></li>
-          <li className="Nav_Content"><Link to="/projects">Projects </Link></li>
-          <li className="Nav_Content"><Link to="/contact">Contact</Link></li>
+          <li className="Nav_Content"><Link to="/about" onClick={() => setShowNavbar(false)}>About</Link></li>
+          <li className="Nav_Content"><Link to="/experience" onClick={() => setShowNavbar(false)}>Experience </Link></li>
+          <li className="Nav_Content"><Link to="/projects" onClick={() => setShowNavbar(false)}>Projects </Link></li>
+          <li className="Nav_Content"><Link to="/contact" onClick={() => setShowNavbar(false)}>Contact</Link></li>
         </ol>
         <div className="resumeBox">
           <div className="Resume"><a href={Resume} download="Parmanand-Resume.pdf">

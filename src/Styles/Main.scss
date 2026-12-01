@@ -24,7 +24,9 @@ body {
 }
 
 .Main_Content {
-    padding: 13vh 30vh 0 30vh;
+    width: 100%;
+    min-width: 0;
+    padding: min(8vh, 6rem) clamp(1rem, 8vw, 7rem) 2rem;
     margin: 0px auto;
     flex: 5;
 }
@@ -41,6 +43,8 @@ body {
     -webkit-box-align: center;
     flex-direction: column;
     align-items: flex-start;
+    min-height: calc(100vh - 11.1rem);
+    min-height: calc(100svh - 11.1rem);
 }
 
 .first_info {
@@ -51,9 +55,8 @@ body {
 }
 
 .name {
-    margin: 0px 0px 0px 12%;
-    font-size: 80px;
-    font-weight: bold;
+    margin: 0;
+    font-size: clamp(2rem, 5.4vw, 5rem);
     font-family:'sans-serif';
     font-weight: bold;
     color: mediumorchid;
@@ -88,12 +91,12 @@ body {
     }
   }
 .position {
-    font-size: 3em;
-    margin-left: 28%;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    margin-left: 0;
     color: teal;
     font-family: cursive;
     width: 100%;
-    height: 10vh;
+    min-height: 1.3em;
 }
 .position::after {
     content: "|";
@@ -103,7 +106,8 @@ body {
     color: #f03d93;
 }
 .headlines {
-    padding: 40px 150px 40px 0;
+    max-width: 55rem;
+    padding: 2rem 0;
 }
 #Programs{
     font-family: cursive;
@@ -515,5 +519,81 @@ code {
 @media (max-width: 48em) {
     .subtitle {
         font-size: 13px;
+    }
+}
+
+@media (max-width: 52em) {
+    .Main_Content {
+        padding: 4rem clamp(1rem, 5vw, 2rem) 2rem;
+    }
+
+    .first_info {
+        font-size: clamp(1rem, 3vw, 1.375rem);
+    }
+
+    .name {
+        font-size: clamp(2rem, 8vw, 3.8rem);
+        overflow-wrap: anywhere;
+    }
+
+    .position {
+        font-size: clamp(1.5rem, 5vw, 2.5rem);
+        overflow-wrap: anywhere;
+    }
+
+    .headlines {
+        padding: 1.5rem 0;
+        font-size: clamp(1rem, 2.5vw, 1.25rem);
+    }
+}
+
+@media (max-width: 30em) {
+    .Main_Content {
+        padding: 3rem 1rem 1.5rem;
+    }
+
+    .GetInTouchBtn {
+        font-size: 1rem;
+        padding: 0.875rem 1rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-height: 31.25em) {
+    .Main_Content {
+        padding: 1rem 2rem;
+    }
+
+    .first_session {
+        min-height: 0;
+        justify-content: flex-start;
+    }
+
+    .first_info {
+        margin-bottom: 0.25rem;
+    }
+
+    .name {
+        font-size: clamp(1.75rem, 5vw, 3rem);
+        margin-bottom: 0.25rem;
+    }
+
+    .position {
+        font-size: clamp(1.25rem, 3vw, 2rem);
+        min-height: 0;
+        margin-bottom: 0.25rem;
+    }
+
+    .headlines {
+        font-size: 0.875rem;
+        line-height: 1.2;
+        padding: 0.5rem 0;
+        margin-bottom: 0.5rem;
+    }
+
+    .GetInTouchBtn {
+        font-size: 1rem;
+        padding: 0.75rem 1rem;
+        white-space: nowrap;
     }
 }

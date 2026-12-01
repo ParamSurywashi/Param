@@ -4,7 +4,7 @@
 
 .card-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(20em , 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
   gap: 20px;
   list-style: none;
   padding: 0;
@@ -72,8 +72,10 @@
 }
 
 .full-screen-content {
-  max-width: 90%;
-  max-height: 90%;
+  max-width: min(90%, 60rem);
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow: auto;
   background: white;
   padding: 20px;
   border-radius: 10px;
@@ -93,8 +95,9 @@
 }
 
 .flip-card {
-  width: 90%;
-  height: 90%;
+  width: 100%;
+  height: min(80vh, 40rem);
+  height: min(80dvh, 40rem);
   position: relative;
 }
 
